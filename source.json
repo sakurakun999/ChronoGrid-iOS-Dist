@@ -15,7 +15,18 @@
       "iconURL": "https://chronogrid.skrk999.com/pwa-512x512.png",
       "tintColor": "7C3AED",
       "category": "utilities",
-      "versions": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "7",
+          "date": "2026-12-30T14:22:25.180Z",
+          "localizedDescription": "初回リリース: iPadOS 27 / iOS 27 2ペイン Liquid Glass UI、WidgetKit（systemExtraLarge 対応）、Live Activities、ControlWidget、通知、BGTask、AppIntents、EventKit、AlarmKit 実装。",
+          "downloadURL": "https://github.com/sakurakun999/ChronoGrid-iOS-Dist/releases/download/v0.1.0/ChronoGrid-v0.1.0.ipa",
+          "size": 1868305,
+          "minOSVersion": "27.0",
+          "sha256": "742d39897087ec5bbe1c38ed113aca4938ce9bd915373b12fb30a3678d701d7f"
+        }
+      ],
       "appPermissions": {
         "entitlements": [
           "com.apple.security.application-groups"
