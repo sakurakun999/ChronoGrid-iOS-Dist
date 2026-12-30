@@ -1,0 +1,30 @@
+{
+  "name": "ChronoGrid",
+  "subtitle": "ChronoGrid iPadOS 27 / iOS 27 公式配信ソース",
+  "description": "ChronoGrid ネイティブアプリの BariStore / AltStore 互換自動更新ソース。",
+  "identifier": "com.skrk999.chronogrid.source",
+  "website": "https://chronogrid.skrk999.com",
+  "iconURL": "https://chronogrid.skrk999.com/pwa-512x512.png",
+  "apps": [
+    {
+      "name": "ChronoGrid",
+      "bundleIdentifier": "com.skrk999.chronogrid",
+      "developerName": "skrk999",
+      "subtitle": "iPadOS 27 / iOS 27 向けモダン時間割アプリ",
+      "localizedDescription": "ChronoGrid 公開 API を利用する高速・軽量な時間割アプリ。iPadOS 27 の2ペイン統合ダッシュボード、Liquid Glass、ウィジェット、Live Activities、通知、Siri ショートカットに対応。",
+      "iconURL": "https://chronogrid.skrk999.com/pwa-512x512.png",
+      "tintColor": "7C3AED",
+      "category": "utilities",
+      "versions": [],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSCalendarsFullAccessUsageDescription": "専用カレンダー「ChronoGrid」へ時間割を同期するために使用します。",
+          "NSAlarmKitUsageDescription": "翌登校日の1限前に集中モード中でも鳴るアラームを設定するために使用します。"
+        }
+      }
+    }
+  ]
+}
