@@ -17,6 +17,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.3.0",
+          "buildVersion": "12",
+          "date": "2027-01-01T11:21:01.813Z",
+          "localizedDescription": "ChronoGrid v0.3.0 (build 12)",
+          "downloadURL": "https://github.com/sakurakun999/ChronoGrid-iOS-Dist/releases/download/v0.3.0/ChronoGrid-v0.3.0.ipa",
+          "size": 2001241,
+          "minOSVersion": "27.0",
+          "sha256": "98266258b37997f866c0697c3d7af8351831002abc078355b8c0c7855cbbd60c"
+        },
+        {
           "version": "0.2.1",
           "buildVersion": "11",
           "date": "2027-01-01T11:06:39.565Z",
